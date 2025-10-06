@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<br><br><br><br>
+<div class="container ps-4">
+    <div class="row">
+        <div class="row">
+            <div class="col">
+                <h1 class="text-center" style="color:green;">
+                    SignUp Form
+                </h1>
+            </div>
+        </div>
+        <div class="row">
+            <form class="border border-2 pt-4 pb-4" action="" method="POST">
+              {% csrf_token %}
+                <div class="mb-3">
+        <label for="" class="form-label ps-1 text-success">Name</label>
+        <input
+            type="text"
+            class="form-control"
+            name=""
+            id=""
+            aria-describedby="helpId"
+            placeholder="User Name"
+            required
+        />
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label ps-1 text-success">Email</label>
+            <input
+                type="email"
+                class="form-control"
+                name=""
+                id=""
+                aria-describedby="helpId"
+                placeholder="Email"
+                required
+            />
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label ps-1 text-success">Password</label>
+            <input
+                type="Password"
+                class="form-control"
+                name=""
+                id=""
+                aria-describedby="helpId"
+                placeholder="Password"
+                required
+            />
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label ps-1 text-success">Confirm Password</label>
+            <input
+                type="Password"
+                class="form-control"
+                name=""
+                id=""
+                aria-describedby="helpId"
+                placeholder="confirm Password"
+                required
+            />
+        </div>
+        
+        <div class="row">
+            <div class="col text-center">
+         <button type="submit" 
+         class="btn btn-primary" 
+         name="Register"> Submit
+         </button>
+            </div>
+        </div>
+</div>
+        </form>
+        </div>
+    </div>
+
+{% endblock%}
